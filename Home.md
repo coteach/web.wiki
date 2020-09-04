@@ -9,8 +9,8 @@ Lesson Plan Hub (教案資源共享協作平台) 協助老師輕鬆分享自己�
 ## 與我們聯絡
 我們團隊目前僅在以下空間合作並同步資訊 (唯一正統僅此一家):
  - Github Organizations: https://github.com/lessionplanhub
- - 專案入口: https://github.com/lessionplanhub/web/wiki
- - Slack: https://app.slack.com/client/T02G2SXKM/CU2CL0X4Z
+ - 目前位置~ 專案入口: https://github.com/lessionplanhub/web/wiki
+ - 我想發問! Slack: https://app.slack.com/client/T02G2SXKM/CU2CL0X4Z
 
 目前核心成員3人
 |  工作         |稱呼      |
