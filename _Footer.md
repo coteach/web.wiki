@@ -11,4 +11,5 @@
 
 加入步驟:
  - 請填寫[Google跳坑表](https://docs.google.com/forms/d/1yXsn7vsYKjQwWSENalyceORZIZp9fpDwLUTWQSQijzY)
+ - 在[Slack](https://app.slack.com/client/T02G2SXKM/CU2CL0X4Z)上告訴我們並取得聯繫
  - 讀一讀[專案進度-我們正在幹嘛](https://docs.google.com/document/d/1A70WEzGMmb9t7ncm7K4ixmBCqoZqqZZISxykMMP5aIc)並參與行動！
