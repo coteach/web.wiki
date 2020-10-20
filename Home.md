@@ -6,7 +6,7 @@ CoTeach (教案資源共享協作平台) 協助老師輕鬆分享自己設計的
 
 ## 與我們聯絡
 我們團隊目前僅在以下空間合作並同步資訊 (唯一正統僅此一家):
- - Github Organizations: [lessionplanhub](https://github.com/lessionplanhub)
+ - Github Organizations: [CoTeach](https://github.com/coteach)
  - 專案入口: [目前位置](https://github.com/lessionplanhub/web/wiki)
  - Slack: [我想問問!](https://app.slack.com/client/T02G2SXKM/CU2CL0X4Z) 
 
@@ -49,4 +49,4 @@ Github與stackoverflow是工程師界廣為人知的好幫手。Github已經不�
 ![未來趨勢](https://i.imgur.com/sRQDvJL.jpg)
 
 ## 預計開發的網站功能
-[預計開發的網站功能](/lessionplanhub/web/wiki/預計開發的網站功能)
+[預計開發的網站功能](/coteach/web/wiki/預計開發的網站功能)
